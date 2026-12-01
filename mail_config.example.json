@@ -1,0 +1,10 @@
+{
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "your-game-email@gmail.com",
+  "smtp_pass": "YOUR_16_CHAR_GMAIL_APP_PASSWORD",
+  "smtp_from": "your-game-email@gmail.com",
+  "game_url": "https://YOUR_GITHUB_USER.github.io/YOUR_REPO/",
+  "geo_lookup": true,
+  "behind_proxy": true
+}

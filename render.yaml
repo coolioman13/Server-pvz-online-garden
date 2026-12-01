@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: pvz-online-garden-backend
+    env: python
+    buildCommand: pip install -r server/requirements.txt
+    startCommand: python server/online_garden_server.py
+    envVars:
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+      - key: OG_BEHIND_PROXY
+        value: "true"
