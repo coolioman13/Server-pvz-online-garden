@@ -1,0 +1,10 @@
+{
+	"name": "Moon Market",
+	"currency": "moonstones",
+	"items": [
+		{"id": "crater_nut", "name": "Crater Nut", "description": "A very tough nut that bumps biting zombies back. Adds Crater Nut to your seed chooser.", "icon": "art/crater_nut_packet.png", "cost": 15, "gives": {"plant": "crater_nut"}, "once": true},
+		{"id": "meteor", "name": "Meteor Strike", "description": "A power-up button in Moon levels: smash a 3x3 area for 3 moonstones. Needs Crater Landing cleared.", "icon": "art/meteor_icon.png", "cost": 20, "gives": {"powerup": "meteor"}, "requires": ["m1"], "once": true},
+		{"id": "stones", "name": "Moonstone Pouch", "description": "Trade 500 coins for 10 moonstones.", "icon": "art/moonstone.png", "cost": 500, "currency": "coins", "gives": {"currency": "moonstones", "amount": 10}, "once": false},
+		{"id": "telescope", "name": "Brass Telescope", "description": "Unlocks the star chart in the Observatory.", "icon": "art/moonstone.png", "cost": 25, "gives": {"unlock": "telescope"}, "once": true}
+	]
+}

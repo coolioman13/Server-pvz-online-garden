@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbo75j6oturu4"
+path="res://.godot/imported/2-01. Ancient Egypt (Choose Your Seeds).mp3-c00c4e27e9d770a07aaae88e1df29c9e.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/2-01. Ancient Egypt (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/2-01. Ancient Egypt (Choose Your Seeds).mp3-c00c4e27e9d770a07aaae88e1df29c9e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

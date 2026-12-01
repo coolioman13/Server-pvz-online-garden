@@ -1,0 +1,24 @@
+extends Pvz2ModLevel
+## The boss level: no normal waves. A camera pan shows the boss arriving, a countdown keeps the
+## pressure on, and the level is won when the Moon Mech falls.
+
+var boss = null
+
+func setup(L) -> void:
+	L.name("Moon Mech").world("moon").sun(400).plant_food(2).no_waves()
+	L.chooser()
+
+func on_start(L) -> void:
+	L.say("Professor Pip", "That's no meteor... it's the MOON MECH!", "art/guide_face.png")
+	L.objective("boss", "Destroy the Moon Mech")
+	L.camera_to(Pvz2Grid.CAM_PREVIEW_X, 1.2)
+	L.after(2.6, func(): L.camera_reset(1.0))
+	L.after(4.0, func(): boss = L.spawn_boss("moon_mech"))
+	L.every_seconds(14.0, func(): L.spawn_group("mummy", 2, -1, 1.0))
+	L.countdown("rage", 240.0, func(): L.message("THE MECH IS ENRAGED!"), "ENRAGE IN")
+
+func on_update(L, _dt: float) -> void:
+	if boss != null and (boss.dead or boss.dying):
+		L.complete("boss")
+		boss = null
+		L.win()

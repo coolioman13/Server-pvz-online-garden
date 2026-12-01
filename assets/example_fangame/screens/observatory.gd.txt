@@ -1,0 +1,57 @@
+extends Pvz2ModScreen
+## The Observatory: a screen built with the UI toolkit. Name your garden (saved in the mod's data),
+## read the star chart (unlocked from the Moon Market) and see your stats.
+
+var garden_name := ""
+var entry := 0
+var tab := 0
+
+const LORE := [
+	{"text": "The Craters", "sub": "Where the zombies landed."},
+	{"text": "Moonstones", "sub": "Dropped by defeated zombies."},
+	{"text": "The Moon Mech", "sub": "Built from three broken rovers."},
+	{"text": "Professor Pip", "sub": "Has lived on the moon for 40 years."},
+]
+const LORE_TEXT := [
+	"Every crater on the lawn slows zombies down. You can't plant in them - plan your rows around them.",
+	"About one zombie in four drops a moonstone. Spend them in the Moon Market on new plants and power-ups.",
+	"The Mech holds the far right of the lawn and calls Moon Walkers. When it's badly hurt it starts dropping meteors on your plants.",
+	"Pip grows the only Moonflowers on the moon. He's very proud of them.",
+]
+
+func on_open() -> void:
+	garden_name = str(data.get("garden_name", ""))
+
+func on_draw(ui) -> void:
+	ui.image(Rect2(0, 0, 1280, 720), "art/title_bg.png", Color(0.6, 0.6, 0.75))
+	ui.panel(Rect2(190, 60, 900, 600), "OBSERVATORY")
+	tab = ui.tabs(Rect2(240, 130, 800, 44), ["GARDEN", "STAR CHART", "STATS"], tab)
+	match tab:
+		0:
+			ui.label(Vector2(260, 222), "Name your garden:", "parchment", Color(0.25, 0.14, 0.05))
+			var nv: String = ui.text_box("garden", Rect2(480, 196, 420, 44), garden_name, "e.g. Sea of Tranquility", 32)
+			if nv != garden_name:
+				garden_name = nv
+			if ui.button(Rect2(910, 194, 120, 48), "SAVE"):
+				data["garden_name"] = garden_name
+				save_data()
+				api.play_sound("prize")
+			var shown := garden_name if garden_name != "" else "your garden"
+			ui.wrapped(Rect2(260, 270, 760, 100), "Welcome back to %s. The night is quiet... for now." % shown, "parchment", Color(0.25, 0.14, 0.05))
+			ui.image(Rect2(560, 360, 160, 160), "art/icon.png")
+		1:
+			if not api.is_unlocked("telescope"):
+				ui.wrapped(Rect2(260, 220, 760, 120), "You need the Brass Telescope from the Moon Market to read the star chart.", "parchment", Color(0.4, 0.15, 0.05), true)
+			else:
+				entry = maxi(ui.list("lore", Rect2(240, 190, 360, 380), LORE, entry, 64.0), 0)
+				ui.wrapped(Rect2(630, 200, 400, 360), str(LORE_TEXT[entry]), "parchment", Color(0.25, 0.14, 0.05))
+		2:
+			var y := 230.0
+			for row in [["Moonstones", api.currency("moonstones")], ["Levels started", int(data.get("levels_started", 0))],
+					["Zombies defeated", int(data.get("zombies_defeated", 0))], ["Save slot", Pvz2Fangame.slot]]:
+				ui.label(Vector2(320, y), str(row[0]), "parchment", Color(0.25, 0.14, 0.05))
+				ui.label(Vector2(940, y), str(row[1]), "parchment", Color(0.1, 0.3, 0.1), "right")
+				y += 48.0
+			ui.progress(Rect2(320, y + 10, 620, 30), clampf(float(data.get("zombies_defeated", 0)) / 200.0, 0.0, 1.0), Color(0.5, 0.6, 1.0), "Road to 200 zombies")
+	if ui.button(Rect2(540, 590, 200, 52), "BACK", "brown"):
+		close()

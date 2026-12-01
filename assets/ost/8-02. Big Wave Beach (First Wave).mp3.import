@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://k64v3rr0y4w1"
+path="res://.godot/imported/8-02. Big Wave Beach (First Wave).mp3-d16d08c9645242f819be94ab4c268649.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/8-02. Big Wave Beach (First Wave).mp3"
+dest_files=["res://.godot/imported/8-02. Big Wave Beach (First Wave).mp3-d16d08c9645242f819be94ab4c268649.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

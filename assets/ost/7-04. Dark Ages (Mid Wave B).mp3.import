@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cawxbax06aohg"
+path="res://.godot/imported/7-04. Dark Ages (Mid Wave B).mp3-0ee89f8d77b448c0d6b869f3779398c5.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/7-04. Dark Ages (Mid Wave B).mp3"
+dest_files=["res://.godot/imported/7-04. Dark Ages (Mid Wave B).mp3-0ee89f8d77b448c0d6b869f3779398c5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

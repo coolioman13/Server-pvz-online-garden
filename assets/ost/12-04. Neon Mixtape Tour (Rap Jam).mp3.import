@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bo55h8to30v04"
+path="res://.godot/imported/12-04. Neon Mixtape Tour (Rap Jam).mp3-97eec0c385ed3bdb28dcc61846e0e954.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/12-04. Neon Mixtape Tour (Rap Jam).mp3"
+dest_files=["res://.godot/imported/12-04. Neon Mixtape Tour (Rap Jam).mp3-97eec0c385ed3bdb28dcc61846e0e954.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

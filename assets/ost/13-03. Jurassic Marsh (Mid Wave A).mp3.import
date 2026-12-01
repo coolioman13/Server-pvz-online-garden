@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c34cwq0tpbmg7"
+path="res://.godot/imported/13-03. Jurassic Marsh (Mid Wave A).mp3-19064d454707aa9eed242ee12e3546e9.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/13-03. Jurassic Marsh (Mid Wave A).mp3"
+dest_files=["res://.godot/imported/13-03. Jurassic Marsh (Mid Wave A).mp3-19064d454707aa9eed242ee12e3546e9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

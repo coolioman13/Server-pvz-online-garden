@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bbdd11rnw07pi"
+path="res://.godot/imported/6-03. Far Future (Mid Wave A).mp3-3c0f3b3ed8086ed22f853479dbecd4a6.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/6-03. Far Future (Mid Wave A).mp3"
+dest_files=["res://.godot/imported/6-03. Far Future (Mid Wave A).mp3-3c0f3b3ed8086ed22f853479dbecd4a6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

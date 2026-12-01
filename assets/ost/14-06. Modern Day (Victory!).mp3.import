@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ccjc10kmj7ak4"
+path="res://.godot/imported/14-06. Modern Day (Victory!).mp3-f7516d1d9e0edc0776e154e1e8678b8b.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/14-06. Modern Day (Victory!).mp3"
+dest_files=["res://.godot/imported/14-06. Modern Day (Victory!).mp3-f7516d1d9e0edc0776e154e1e8678b8b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

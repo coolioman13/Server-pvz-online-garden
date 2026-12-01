@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbo1k3dfx5cxp"
+path="res://.godot/imported/9-07. Frostbite Caves (Reward).mp3-f7bbfec554a14e17faa05ffed59b4f97.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/9-07. Frostbite Caves (Reward).mp3"
+dest_files=["res://.godot/imported/9-07. Frostbite Caves (Reward).mp3-f7bbfec554a14e17faa05ffed59b4f97.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b8186xmy7xkqo"
+path="res://.godot/imported/6-05. Far Future (Final Wave).mp3-7d1e647eb41e0097e94bd9bd66486d64.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/6-05. Far Future (Final Wave).mp3"
+dest_files=["res://.godot/imported/6-05. Far Future (Final Wave).mp3-7d1e647eb41e0097e94bd9bd66486d64.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

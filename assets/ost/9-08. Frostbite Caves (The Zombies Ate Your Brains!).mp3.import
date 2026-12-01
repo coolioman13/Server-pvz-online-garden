@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://batbr5dgqiyoi"
+path="res://.godot/imported/9-08. Frostbite Caves (The Zombies Ate Your Brains!).mp3-28e1822d134cfbd3f43830e440af65d5.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/9-08. Frostbite Caves (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/9-08. Frostbite Caves (The Zombies Ate Your Brains!).mp3-28e1822d134cfbd3f43830e440af65d5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

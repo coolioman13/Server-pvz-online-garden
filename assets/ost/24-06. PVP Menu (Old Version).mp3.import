@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c0skxrdg7daxm"
+path="res://.godot/imported/24-06. PVP Menu (Old Version).mp3-d49fe9d4e6d8a60bd885b30d0fe2485f.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/24-06. PVP Menu (Old Version).mp3"
+dest_files=["res://.godot/imported/24-06. PVP Menu (Old Version).mp3-d49fe9d4e6d8a60bd885b30d0fe2485f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

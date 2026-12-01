@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnmrkj7vt11dq"
+path="res://.godot/imported/8-03. Big Wave Beach (Mid Wave A).mp3-e957ac1a8e5eac8b15ce0041fc62e3f7.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/8-03. Big Wave Beach (Mid Wave A).mp3"
+dest_files=["res://.godot/imported/8-03. Big Wave Beach (Mid Wave A).mp3-e957ac1a8e5eac8b15ce0041fc62e3f7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

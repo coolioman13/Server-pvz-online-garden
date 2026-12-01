@@ -1,0 +1,9 @@
+{
+	"Laser Bean": "Haricot Laser",
+	"Fires lasers that pierce three zombies.": "Tire des lasers qui transpercent trois zombies.",
+	"Crater Nut": "Noix de Cratere",
+	"Moon Walker": "Marcheur Lunaire",
+	"Moon Mech": "Mecha Lunaire",
+	"Meteor Strike": "Frappe de Meteore",
+	"Professor Pip": "Professeur Pip"
+}

@@ -1,0 +1,25 @@
+# What's new - v0.0.2 beta (previous update)
+- the project is soon ending for a complete overhaul on a new game engine 
+- thank you for your patience and I hope you enjoyed the project
+
+
+# The End? (v0.0.2,5 beta) - PREVIOUS UPDATE 
+ - we can confirm that we will use Godot as the game engine 
+ 
+ -hope it works out 
+ 
+# GOOD NEWS - WE WORKED IT OUT? (0.0.3b testing beta)
+
+- The game will stay on web meaning you can continue vibing and testing the newest features! have fun playing!
+ 
+# NEW UPDATES & UPCOMING FEATURES (0.0.3 beta) (LATEST)
+- NEW: shop, quests, and almanac buttons introduced! 
+- NEW: coins, gems, and world keys!
+- NEW: Tutorial almost fully implemented!
+- UPCOMING: use for the currencys introduced in this update
+- UPCOMING: shop, almanac and quests
+- UPCOMING: full tutorial and better lose and winning stuff
+-                  HAVE FUN!
+
+ # ~By the PvZ online Garden team
+ - love y'all 

@@ -1,0 +1,35 @@
+extends Pvz2ModZombie
+## Low gravity: the first time it reaches a plant it bounces over it, then walks and eats normally.
+
+var jumped := false
+var hop_t := -1.0
+var hop_from := 0.0
+
+func _init() -> void:
+	id = "moon_walker"
+	display_name = "Moon Walker"
+	description = "Bounces over the first plant it meets."
+	health = 340
+	speed = 0.22
+	eat_dps = 100
+	wave_cost = 150
+	art = {"walk": "zombie:future", "eat": "zombie:future", "tint": [0.72, 0.85, 1.15]}
+
+func on_update(api, dt: float) -> void:
+	var z = api.zombie
+	if hop_t >= 0.0:
+		hop_t += dt
+		var k := clampf(hop_t / 0.9, 0.0, 1.0)
+		z.wx = lerpf(hop_from, hop_from - api.tiles(1.3), k)
+		z.z = sin(k * PI) * 150.0
+		if k >= 1.0:
+			hop_t = -1.0
+			z.z = 0.0
+		return
+	if not jumped and z.freeze_timer <= 0.0 and api.board.find_plant_for_zombie(z) != null:
+		jumped = true
+		hop_t = 0.0
+		hop_from = z.wx
+		api.play_sound("sfx/boing.wav", 0.7)
+		return
+	api.walk_and_eat(dt)

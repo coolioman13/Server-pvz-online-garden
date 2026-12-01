@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dlwgnx6xpjrx3"
+path="res://.godot/imported/7-06. Dark Ages (Victory!).mp3-2019e73e18b253a8a9392b8d371ec124.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/7-06. Dark Ages (Victory!).mp3"
+dest_files=["res://.godot/imported/7-06. Dark Ages (Victory!).mp3-2019e73e18b253a8a9392b8d371ec124.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

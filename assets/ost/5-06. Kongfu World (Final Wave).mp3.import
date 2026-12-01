@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b2jd23xvfrwfr"
+path="res://.godot/imported/5-06. Kongfu World (Final Wave).mp3-f4f220262a7367bfa2172f07b56b74d9.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/5-06. Kongfu World (Final Wave).mp3"
+dest_files=["res://.godot/imported/5-06. Kongfu World (Final Wave).mp3-f4f220262a7367bfa2172f07b56b74d9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

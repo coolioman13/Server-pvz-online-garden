@@ -1,0 +1,2 @@
+{"image": "art/spark.png", "count": 6, "lifetime": [0.2, 0.45], "speed": [80, 220], "angle": [100, 260],
+ "gravity": 0, "drag": 2.0, "scale": [1.0, 0.1], "color": [[1.0, 0.5, 0.9, 1.0], [0.5, 0.6, 1.0, 0.0]], "spread": 6}

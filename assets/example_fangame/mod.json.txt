@@ -1,0 +1,33 @@
+{
+	"id": "moonlit_garden",
+	"name": "Moonlit Garden",
+	"author": "PvZ 2 Remade (example fangame)",
+	"version": "1.0.0",
+	"description": "Example total conversion: a moon world with its own plants, zombies, boss, tiles, power-up, map, shop, currency, music and story. Read its files to see how everything is built.",
+	"icon": "art/icon.png",
+	"main": "main.gd",
+	"multiplayer": true,
+	"priority": 0,
+	"fangame": {
+		"title": "Moonlit Garden",
+		"icon": "art/icon.png",
+		"background": "art/title_bg.png",
+		"music": "music/title.wav",
+		"menu": [
+			{"text": "PLAY", "action": "map:moon"},
+			{"text": "OBSERVATORY", "action": "screen:screens/observatory.gd"},
+			{"text": "MOON MARKET", "action": "shop:market"},
+			{"text": "CREDITS", "action": "credits"},
+			{"text": "QUIT", "action": "quit"}
+		],
+		"credits": "credits.txt",
+		"save_slots": 2,
+		"currencies": [{"id": "moonstones", "name": "Moonstones", "icon": "art/moonstone.png", "start": 10}],
+		"plants": {"start": ["sunflower", "peashooter", "wallnut", "laser_bean"]},
+		"allow_base_game": true,
+		"overrides": {
+			"sounds": {"sun": "sfx/chime.wav"},
+			"strings": {"PLANT_SUNFLOWER": "Moonflower"}
+		}
+	}
+}

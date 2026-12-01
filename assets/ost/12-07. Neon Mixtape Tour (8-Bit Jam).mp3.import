@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b264eln4g3n33"
+path="res://.godot/imported/12-07. Neon Mixtape Tour (8-Bit Jam).mp3-f8f10f84649be875228846c9602a87a7.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/12-07. Neon Mixtape Tour (8-Bit Jam).mp3"
+dest_files=["res://.godot/imported/12-07. Neon Mixtape Tour (8-Bit Jam).mp3-f8f10f84649be875228846c9602a87a7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

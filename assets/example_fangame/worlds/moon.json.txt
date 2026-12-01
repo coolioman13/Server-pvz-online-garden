@@ -1,0 +1,26 @@
+{
+	"name": "Moon Base",
+	"stage": "FutureStage",
+	"background": "art/moon_lawn.png",
+	"background_scale": 4.0,
+	"layers": [{"image": "art/moon_stars.png", "parallax": 0.3, "x": 0, "y": 0, "scale": 4.0, "front": false}],
+	"grid": {"cols": 9, "rows": 6},
+	"tiles": {"mod": [{"type": "crater", "col": 7, "row": 1}, {"type": "crater", "col": 6, "row": 4}]},
+	"lawn_tint": [0.95, 0.97, 1.0],
+	"mowers": "art/rover.png",
+	"sun_drop": true,
+	"music": {
+		"level": {"layers": ["music/moon_base.wav", "music/moon_drums.wav", "music/moon_lead.wav", "music/moon_choir.wav"]},
+		"map": "music/map.wav"
+	},
+	"map": {
+		"title": "Moon Base",
+		"background": "art/moon_map.png",
+		"nodes": [
+			{"id": "m1", "level": "levels/moon1.gd", "name": "Crater Landing", "x": 260, "y": 470},
+			{"id": "m2", "level": "levels/moon2.json", "name": "Meteor Night", "x": 610, "y": 360},
+			{"id": "boss", "level": "levels/moon_boss.gd", "name": "Moon Mech", "x": 960, "y": 280, "icon": "art/boss_node.png"}
+		],
+		"npcs": [{"type": "guide", "x": 130, "y": 640}]
+	}
+}

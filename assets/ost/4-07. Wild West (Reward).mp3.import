@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vwh4x666q1tp"
+path="res://.godot/imported/4-07. Wild West (Reward).mp3-bb0557e8ce0bb2e862f7e63f3c852e38.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/4-07. Wild West (Reward).mp3"
+dest_files=["res://.godot/imported/4-07. Wild West (Reward).mp3-bb0557e8ce0bb2e862f7e63f3c852e38.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

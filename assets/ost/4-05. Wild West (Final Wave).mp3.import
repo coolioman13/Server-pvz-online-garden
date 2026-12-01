@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dwuo8c47dvf3q"
+path="res://.godot/imported/4-05. Wild West (Final Wave).mp3-aabd3ec1e29a68e072251a3f96bccd93.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/4-05. Wild West (Final Wave).mp3"
+dest_files=["res://.godot/imported/4-05. Wild West (Final Wave).mp3-aabd3ec1e29a68e072251a3f96bccd93.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

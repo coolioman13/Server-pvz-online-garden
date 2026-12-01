@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dhcbwyycqwgjp"
+path="res://.godot/imported/3-02. Pirate Seas (First Wave).mp3-1b08d5783228d3aed2f61674f8db4dcd.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/3-02. Pirate Seas (First Wave).mp3"
+dest_files=["res://.godot/imported/3-02. Pirate Seas (First Wave).mp3-1b08d5783228d3aed2f61674f8db4dcd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

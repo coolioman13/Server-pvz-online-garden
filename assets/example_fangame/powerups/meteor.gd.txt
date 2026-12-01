@@ -1,0 +1,19 @@
+extends Pvz2ModPowerUp
+## Calls a meteor down on a tile. Costs moonstones; bought in the Moon Market (or given by a level).
+
+func _init() -> void:
+	id = "meteor"
+	display_name = "Meteor Strike"
+	description = "Smash a 3x3 area. Costs 3 moonstones."
+	icon = "art/meteor_icon.png"
+	cost = 3
+	cost_currency = "moonstones"
+	cooldown = 25.0
+	targeted = true
+	in_levels = false
+
+func on_use(api, _tile: Vector2i, world_pos: Vector2) -> bool:
+	api.explode(world_pos, 1.6, 1800.0)
+	api.particles("sparkle", world_pos + Vector2(0, -40))
+	api.shake(12.0, 0.4)
+	return true

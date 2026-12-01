@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bt7y0o215rsil"
+path="res://.godot/imported/10-02. Sky City (Choose Your Seeds).mp3-5eef4ef1d911c7afefab3ce432b0a8a0.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/10-02. Sky City (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/10-02. Sky City (Choose Your Seeds).mp3-5eef4ef1d911c7afefab3ce432b0a8a0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

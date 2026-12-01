@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bqhpfvp8hfirs"
+path="res://.godot/imported/10-07. Sky City (The Zombies Ate Your Brains!).mp3-87f0742f5a0c871d39fc39612d875ade.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/10-07. Sky City (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/10-07. Sky City (The Zombies Ate Your Brains!).mp3-87f0742f5a0c871d39fc39612d875ade.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

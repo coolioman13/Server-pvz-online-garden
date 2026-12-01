@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vtglx7p2e1cw"
+path="res://.godot/imported/5-07. Kongfu World (Victory!).mp3-36629d2bfed6609fa8fdeb7d0ba4323c.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/5-07. Kongfu World (Victory!).mp3"
+dest_files=["res://.godot/imported/5-07. Kongfu World (Victory!).mp3-36629d2bfed6609fa8fdeb7d0ba4323c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

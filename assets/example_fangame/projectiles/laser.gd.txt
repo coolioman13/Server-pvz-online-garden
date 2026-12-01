@@ -1,0 +1,12 @@
+extends Pvz2ModProjectile
+## A fast piercing laser bolt.
+
+func _init() -> void:
+	id = "laser"
+	damage = 30.0
+	speed = 900.0
+	pierce = 3
+	art = {"idle": "art/laser.png", "scale": 1.0}
+
+func on_hit(api, z) -> void:
+	api.particles("sparkle_small", Vector2(z.wx, z.wy - 70.0))

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://gj0yomajiyj5"
+path="res://.godot/imported/3-08. Pirate Seas (The Zombies Ate Your Brains!).mp3-71bae356e66bcb73dff74de8a6d0bc3e.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/3-08. Pirate Seas (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/3-08. Pirate Seas (The Zombies Ate Your Brains!).mp3-71bae356e66bcb73dff74de8a6d0bc3e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

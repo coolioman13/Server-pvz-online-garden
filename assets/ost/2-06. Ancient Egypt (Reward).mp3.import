@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://orca08hdyhrp"
+path="res://.godot/imported/2-06. Ancient Egypt (Reward).mp3-9c66f169d690f8d05370599366e73f96.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/2-06. Ancient Egypt (Reward).mp3"
+dest_files=["res://.godot/imported/2-06. Ancient Egypt (Reward).mp3-9c66f169d690f8d05370599366e73f96.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

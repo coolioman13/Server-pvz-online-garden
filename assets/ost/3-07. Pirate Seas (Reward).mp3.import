@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bj8ifkkna7y6b"
+path="res://.godot/imported/3-07. Pirate Seas (Reward).mp3-34f337247b2b2859a469f0f2cf70b649.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/3-07. Pirate Seas (Reward).mp3"
+dest_files=["res://.godot/imported/3-07. Pirate Seas (Reward).mp3-34f337247b2b2859a469f0f2cf70b649.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

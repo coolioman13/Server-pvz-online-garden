@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dms5dtpil4ojb"
+path="res://.godot/imported/5-10. Kongfu World (Demonstration Minigame).mp3-8385793f7984b27b33dde88c255a9877.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/5-10. Kongfu World (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/5-10. Kongfu World (Demonstration Minigame).mp3-8385793f7984b27b33dde88c255a9877.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

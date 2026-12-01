@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://g5okxn77w1mw"
+path="res://.godot/imported/2-07. Ancient Egypt (The Zombies Ate Your Brains!).mp3-afd994970516eaa744fc9b64e2fd83f9.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/2-07. Ancient Egypt (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/2-07. Ancient Egypt (The Zombies Ate Your Brains!).mp3-afd994970516eaa744fc9b64e2fd83f9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

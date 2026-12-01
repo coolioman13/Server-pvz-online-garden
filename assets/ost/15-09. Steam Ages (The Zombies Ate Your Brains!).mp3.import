@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dqbfgwcfuusat"
+path="res://.godot/imported/15-09. Steam Ages (The Zombies Ate Your Brains!).mp3-e6fba0830f3d95a520c1a19c87c5dd18.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/15-09. Steam Ages (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/15-09. Steam Ages (The Zombies Ate Your Brains!).mp3-e6fba0830f3d95a520c1a19c87c5dd18.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

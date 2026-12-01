@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://idc57s3ds2tw"
+path="res://.godot/imported/6-06. Far Future (Victory!).mp3-79d3f44c94b1e5ba859befc9f88caf04.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/6-06. Far Future (Victory!).mp3"
+dest_files=["res://.godot/imported/6-06. Far Future (Victory!).mp3-79d3f44c94b1e5ba859befc9f88caf04.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

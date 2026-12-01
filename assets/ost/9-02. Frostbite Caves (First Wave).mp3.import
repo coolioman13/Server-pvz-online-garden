@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dble8c5ts3udb"
+path="res://.godot/imported/9-02. Frostbite Caves (First Wave).mp3-0bbba14c4f516d14af1ad186737a9a7c.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/9-02. Frostbite Caves (First Wave).mp3"
+dest_files=["res://.godot/imported/9-02. Frostbite Caves (First Wave).mp3-0bbba14c4f516d14af1ad186737a9a7c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,15 @@
+extends Pvz2ModTile
+## A breakable obstacle: zombies have to chew through it before they can pass.
+
+func _init() -> void:
+	id = "moon_rock"
+	display_name = "Moon Rock"
+	blocks_planting = true
+	blocks_zombies = true
+	health = 1200.0
+	ground_layer = false
+	art = {"idle": "art/moon_rock.png"}
+
+func on_destroyed(api) -> void:
+	api.particles("sparkle", api.tile_center(col, row) + Vector2(0, -40))
+	api.play_sound("explosion")

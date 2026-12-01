@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5k20u6c13jdq"
+path="res://.godot/imported/11-08. Lost City (The Zombies Ate Your Brains!).mp3-ffd2ef649990d61227dd168df56d901a.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/11-08. Lost City (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/11-08. Lost City (The Zombies Ate Your Brains!).mp3-ffd2ef649990d61227dd168df56d901a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

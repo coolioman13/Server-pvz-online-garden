@@ -1,0 +1,19 @@
+extends Pvz2ModPlant
+## A tough moon-rock nut animated with a keyframe rig (anims/crater_nut.rig.json).
+## Every few seconds while it's being eaten it bumps the zombies in front of it back.
+
+func _init() -> void:
+	id = "crater_nut"
+	display_name = "Crater Nut"
+	description = "Very tough. Bumps biting zombies back."
+	cost = 75
+	recharge = 20.0
+	health = 4000
+	art = {"idle": "rig:anims/crater_nut.rig.json", "packet": "art/crater_nut_packet.png", "scale": 0.9}
+
+func on_damaged(api, amount: float) -> float:
+	if api.every(3.0, "bump"):
+		for z in api.zombies_in_lane(api.plant.row, api.plant.wx, api.plant.wx + api.tiles(1.2)):
+			api.knockback(z, 0.6)
+		api.play_sound("sfx/boing.wav", 0.5)
+	return amount

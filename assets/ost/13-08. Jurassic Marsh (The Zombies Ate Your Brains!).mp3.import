@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://btdlfeldweeo1"
+path="res://.godot/imported/13-08. Jurassic Marsh (The Zombies Ate Your Brains!).mp3-dc860b6fa0767890bcd1da989ed3ac69.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/13-08. Jurassic Marsh (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/13-08. Jurassic Marsh (The Zombies Ate Your Brains!).mp3-dc860b6fa0767890bcd1da989ed3ac69.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

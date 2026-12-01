@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://danf3ok28f0tt"
+path="res://.godot/imported/10-03. Sky City (First Wave).mp3-39a412bec2a745f63f2a822d515d546b.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/10-03. Sky City (First Wave).mp3"
+dest_files=["res://.godot/imported/10-03. Sky City (First Wave).mp3-39a412bec2a745f63f2a822d515d546b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

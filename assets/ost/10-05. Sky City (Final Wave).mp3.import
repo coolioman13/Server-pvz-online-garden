@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://rt6s0vpfusnk"
+path="res://.godot/imported/10-05. Sky City (Final Wave).mp3-e76da56a51ccae4b129b94e078cbb084.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/10-05. Sky City (Final Wave).mp3"
+dest_files=["res://.godot/imported/10-05. Sky City (Final Wave).mp3-e76da56a51ccae4b129b94e078cbb084.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

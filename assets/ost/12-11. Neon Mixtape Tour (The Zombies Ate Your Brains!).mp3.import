@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bbsgfu5u6ap5j"
+path="res://.godot/imported/12-11. Neon Mixtape Tour (The Zombies Ate Your Brains!).mp3-8e85b6505579be3f315198183b7aba81.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/12-11. Neon Mixtape Tour (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/12-11. Neon Mixtape Tour (The Zombies Ate Your Brains!).mp3-8e85b6505579be3f315198183b7aba81.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

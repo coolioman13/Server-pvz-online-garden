@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://k6d6423vk0i8"
+path="res://.godot/imported/3-01. Pirate Seas (Choose Your Seeds).mp3-da848e90335e3ad17c9c50e8828a0eed.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/3-01. Pirate Seas (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/3-01. Pirate Seas (Choose Your Seeds).mp3-da848e90335e3ad17c9c50e8828a0eed.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

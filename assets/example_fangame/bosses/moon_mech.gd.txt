@@ -1,0 +1,31 @@
+extends Pvz2ModBoss
+## Three-phase boss. Holds column 7, sends Moon Walkers, and in its last phase drops meteors on plants.
+
+func _init() -> void:
+	id = "moon_mech"
+	display_name = "Moon Mech"
+	bar_name = "MOON MECH"
+	health = 7000
+	speed = 0.16
+	anchor_col = 7.0
+	eat_dps = 400
+	bar_color = Color(0.55, 0.35, 1.0)
+	phases = [{"at": 0.66, "name": "OVERCHARGED!"}, {"at": 0.33, "name": "METEOR STORM!"}]
+	art = {"walk": "zombie:egypt_gargantuar", "idle": "zombie:egypt_gargantuar", "tint": [0.7, 0.6, 1.2], "scale": 1.2}
+	hitbox = {"x": -170, "y": -560, "w": 340, "h": 560}
+
+func on_update(api, dt: float) -> void:
+	super.on_update(api, dt)
+	if api.every(9.0 - phase * 2.5, "minions"):
+		for i in 1 + phase:
+			api.spawn_zombie("mod:moonlit_garden.moon_walker", api.rng.randi_range(0, Pvz2Grid.ROWS - 1))
+	if phase >= 2 and api.every(6.0, "meteor"):
+		var targets: Array = api.board.plants.filter(func(p): return not p.dead)
+		if not targets.is_empty():
+			var p = targets[api.rng.randi() % targets.size()]
+			api.explode(Vector2(p.wx, p.wy), 0.6, 600.0, true)
+			api.particles("sparkle", Vector2(p.wx, p.wy - 60))
+
+func on_phase(api, _i: int, _info: Dictionary) -> void:
+	api.shake(14.0, 0.6)
+	api.play_sound("siren")

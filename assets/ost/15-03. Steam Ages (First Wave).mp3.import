@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bxn3hs2m5t60l"
+path="res://.godot/imported/15-03. Steam Ages (First Wave).mp3-ddcf27e9d75d9985f77f00127df1129e.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/15-03. Steam Ages (First Wave).mp3"
+dest_files=["res://.godot/imported/15-03. Steam Ages (First Wave).mp3-ddcf27e9d75d9985f77f00127df1129e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

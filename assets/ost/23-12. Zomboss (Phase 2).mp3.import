@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cst4qsanji3l1"
+path="res://.godot/imported/23-12. Zomboss (Phase 2).mp3-7d90ca6886af778958d59d54e188dad5.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/23-12. Zomboss (Phase 2).mp3"
+dest_files=["res://.godot/imported/23-12. Zomboss (Phase 2).mp3-7d90ca6886af778958d59d54e188dad5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

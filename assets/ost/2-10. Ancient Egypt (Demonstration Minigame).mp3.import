@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b4l8k5jmubiit"
+path="res://.godot/imported/2-10. Ancient Egypt (Demonstration Minigame).mp3-d447379f6d51eed5756c1dd219e12884.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/2-10. Ancient Egypt (Demonstration Minigame).mp3"
+dest_files=["res://.godot/imported/2-10. Ancient Egypt (Demonstration Minigame).mp3-d447379f6d51eed5756c1dd219e12884.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

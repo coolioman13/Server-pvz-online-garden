@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dgkyasghnt6mg"
+path="res://.godot/imported/12-01. Neon Mixtape Tour (Choose Your Seeds - No Jam).mp3-4216f84ef0acaac1aea4f886de5d33eb.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/12-01. Neon Mixtape Tour (Choose Your Seeds - No Jam).mp3"
+dest_files=["res://.godot/imported/12-01. Neon Mixtape Tour (Choose Your Seeds - No Jam).mp3-4216f84ef0acaac1aea4f886de5d33eb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

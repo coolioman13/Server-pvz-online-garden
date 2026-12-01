@@ -1,0 +1,39 @@
+extends Pvz2ModMain
+## Moonlit Garden's global script. It only acts in its own levels (or while the fangame runs):
+## moonstones drop from defeated zombies, a HUD counter, a moonlight screen filter and some save stats.
+
+func _mine(api) -> bool:
+	if Pvz2Fangame.active_id == mod_id:
+		return true
+	return api.board != null and str(api.board.runner.mod_world.get("mod", "")) == mod_id
+
+func on_level_start(api) -> void:
+	if not _mine(api):
+		return
+	api.screen_shader("moonlight", {"strength": 0.35})
+	data["levels_started"] = int(data.get("levels_started", 0)) + 1
+	save_data()
+
+func on_zombie_killed(api, z) -> void:
+	if not _mine(api):
+		return
+	data["zombies_defeated"] = int(data.get("zombies_defeated", 0)) + 1
+	if api.rng.randf() < 0.25:
+		api.add_currency("moonstones", 1)
+		api.particles("sparkle", Vector2(z.wx, z.wy - 80.0))
+
+func on_level_end(api, won: bool) -> void:
+	if not _mine(api):
+		return
+	if won:
+		api.add_currency("moonstones", 5)
+	save_data()
+
+func draw_over_hud(api, g) -> void:
+	if not _mine(api) or api.board.phase != Pvz2Board.Phase.PLAYING:
+		return
+	var txt := "Moonstones: %d" % api.currency("moonstones")
+	g.set_color(Color(0.05, 0.07, 0.16, 0.78))
+	g.fill_rect(176, 22, 210, 34)
+	api.draw_text(g, txt, Vector2(281, 39), Color(0.72, 0.9, 1.0))
+	g.set_color(Color.WHITE)

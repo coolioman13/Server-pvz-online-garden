@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnwrag185rpqv"
+path="res://.godot/imported/9-01. Frostbite Caves (Choose Your Seeds).mp3-5dc0cf59dc0f1b4f2c886693a1544879.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/9-01. Frostbite Caves (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/9-01. Frostbite Caves (Choose Your Seeds).mp3-5dc0cf59dc0f1b4f2c886693a1544879.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

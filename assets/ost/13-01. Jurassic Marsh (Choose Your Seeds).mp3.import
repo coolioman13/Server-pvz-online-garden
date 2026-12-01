@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bhevv4i2gfvxl"
+path="res://.godot/imported/13-01. Jurassic Marsh (Choose Your Seeds).mp3-150da229dbbffdc57263ef11404b7bb2.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/13-01. Jurassic Marsh (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/13-01. Jurassic Marsh (Choose Your Seeds).mp3-150da229dbbffdc57263ef11404b7bb2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

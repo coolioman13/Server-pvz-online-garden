@@ -1,0 +1,29 @@
+extends Pvz2ModPlant
+## Fires lasers (projectiles/laser.gd) that pierce three zombies. Plant Food: lasers down three lanes.
+
+var fire_t := 0.0
+
+func _init() -> void:
+	id = "laser_bean"
+	display_name = "Laser Bean"
+	description = "Fires lasers that pierce three zombies."
+	cost = 150
+	recharge = 7.5
+	health = 300
+	art = {"idle": "art/laser_bean.gif", "attack": "art/laser_bean_fire.png", "packet": "art/laser_bean_packet.png"}
+
+func on_update(api, dt: float) -> void:
+	fire_t = maxf(fire_t - dt, 0.0)
+	if fire_t <= 0.0:
+		api.set_anim("idle")
+	if api.every(1.6) and api.zombie_ahead():
+		api.set_anim("attack")
+		fire_t = 0.25
+		api.shoot({"projectile": "laser", "y": api.plant.wy - 70.0})
+		api.play_sound("sfx/laser.wav", 0.6)
+
+func on_plant_food(api) -> bool:
+	for r in range(maxi(api.plant.row - 1, 0), mini(api.plant.row + 2, Pvz2Grid.ROWS)):
+		api.shoot({"projectile": "laser", "row": r, "damage": 140, "pierce": 99, "y": Pvz2Grid.row_y_foot_world(r) - 70.0})
+	api.particles("sparkle", api.self_pos() + Vector2(0, -80))
+	return true

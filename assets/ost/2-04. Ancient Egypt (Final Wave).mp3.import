@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bh3v4cxq3adol"
+path="res://.godot/imported/2-04. Ancient Egypt (Final Wave).mp3-42bf0477d54f9fb60cf38957c5d666f3.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/2-04. Ancient Egypt (Final Wave).mp3"
+dest_files=["res://.godot/imported/2-04. Ancient Egypt (Final Wave).mp3-42bf0477d54f9fb60cf38957c5d666f3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

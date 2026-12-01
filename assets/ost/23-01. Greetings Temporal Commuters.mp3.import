@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://chrk5fdeff3b1"
+path="res://.godot/imported/23-01. Greetings Temporal Commuters.mp3-36bc2803f6797c9fb9c07c2291891107.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/23-01. Greetings Temporal Commuters.mp3"
+dest_files=["res://.godot/imported/23-01. Greetings Temporal Commuters.mp3-36bc2803f6797c9fb9c07c2291891107.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

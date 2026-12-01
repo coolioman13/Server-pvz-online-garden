@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://k7nrulv6h37u"
+path="res://.godot/imported/7-02. Dark Ages (First Wave).mp3-5bcefccab52c02624e255cfc85d8ff09.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/7-02. Dark Ages (First Wave).mp3"
+dest_files=["res://.godot/imported/7-02. Dark Ages (First Wave).mp3-5bcefccab52c02624e255cfc85d8ff09.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

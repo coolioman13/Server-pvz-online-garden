@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bj0gsuupxxw1m"
+path="res://.godot/imported/9-03. Frostbite Caves (Mid Wave A).mp3-717b11e1479477da48e65a655a6b9bf1.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/9-03. Frostbite Caves (Mid Wave A).mp3"
+dest_files=["res://.godot/imported/9-03. Frostbite Caves (Mid Wave A).mp3-717b11e1479477da48e65a655a6b9bf1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

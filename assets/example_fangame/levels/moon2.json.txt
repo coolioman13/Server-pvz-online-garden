@@ -1,0 +1,27 @@
+{
+	"name": "Meteor Night",
+	"world": "moonlit_garden.moon",
+	"stage": "FutureStage",
+	"starting_sun": 175,
+	"starting_pf": 1,
+	"sun_drop": true,
+	"mowers": true,
+	"seed_mode": "chooser",
+	"powerups": ["meteor"],
+	"tiles": [{"type": "moon_rock", "col": 5, "row": 0}, {"type": "moon_rock", "col": 5, "row": 5}],
+	"objectives": {"max_plants_lost": 5},
+	"triggers": [
+		{"when": "start", "do": "message", "text": "Data level: trigger blocks and objectives, no code"},
+		{"when": "wave", "value": 3, "do": "lightning", "count": 3},
+		{"when": "time", "value": 45, "do": "dialogue", "speaker": "Professor Pip", "text": "Meteors! Try the Meteor Strike button on the right."},
+		{"when": "kills", "value": 15, "do": "plant_food", "count": 1},
+		{"when": "every", "value": 30, "do": "add_sun", "amount": 50}
+	],
+	"waves": [
+		{"flag": false, "zombies": [{"t": "mummy", "r": -1, "pf": false}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": false}]},
+		{"flag": false, "zombies": [{"t": "mummy_armor1", "r": -1, "pf": false}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": false}, {"t": "mummy", "r": -1, "pf": false}]},
+		{"flag": true, "zombies": [{"t": "mummy_flag", "r": 2, "pf": false}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": true}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": false}, {"t": "mummy_armor1", "r": -1, "pf": false}]},
+		{"flag": false, "zombies": [{"t": "mummy_armor2", "r": -1, "pf": false}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": false}, {"t": "mummy_armor1", "r": -1, "pf": false}]},
+		{"flag": true, "zombies": [{"t": "mummy_flag", "r": 3, "pf": false}, {"t": "mummy_armor2", "r": -1, "pf": true}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": false}, {"t": "mod:moonlit_garden.moon_walker", "r": -1, "pf": false}, {"t": "explorer", "r": -1, "pf": false}]}
+	]
+}

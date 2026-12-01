@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://tje03hdxami4"
+path="res://.godot/imported/3-05. Pirate Seas (Final Wave).mp3-192e663814078a588967f62d0c60538f.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/3-05. Pirate Seas (Final Wave).mp3"
+dest_files=["res://.godot/imported/3-05. Pirate Seas (Final Wave).mp3-192e663814078a588967f62d0c60538f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

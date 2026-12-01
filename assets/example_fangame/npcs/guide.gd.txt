@@ -1,0 +1,19 @@
+extends Pvz2ModNpc
+## Professor Pip, the garden's guide. Click him on the world map.
+
+var talks := 0
+
+func _init() -> void:
+	id = "guide"
+	display_name = "Professor Pip"
+	art = {"idle": "art/guide.gif", "scale": 1.3}
+	portrait = "art/guide_face.png"
+
+func on_click(api) -> void:
+	talks += 1
+	var stones: int = api.currency("moonstones")
+	if talks == 1:
+		api.say(display_name, "Welcome to the Moonlit Garden! The zombies landed in the craters last night.", portrait)
+		api.say(display_name, "Clear the landing sites on the map. Every zombie you beat might drop a moonstone.", portrait)
+	else:
+		api.say(display_name, "You have %d moonstones. The Moon Market sells new plants and the Meteor Strike power-up!" % stones, portrait)

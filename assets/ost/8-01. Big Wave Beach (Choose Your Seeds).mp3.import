@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bsf4lieb6lpcm"
+path="res://.godot/imported/8-01. Big Wave Beach (Choose Your Seeds).mp3-411c23c5ce32c355b021755ac3016089.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/8-01. Big Wave Beach (Choose Your Seeds).mp3"
+dest_files=["res://.godot/imported/8-01. Big Wave Beach (Choose Your Seeds).mp3-411c23c5ce32c355b021755ac3016089.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

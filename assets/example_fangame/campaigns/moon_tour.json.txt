@@ -1,0 +1,5 @@
+{
+	"name": "Moon Tour",
+	"description": "The Moonlit Garden levels as a plain campaign (also playable in online co-op).",
+	"levels": ["levels/moon1.gd", "levels/moon2.json", "levels/moon_boss.gd"]
+}

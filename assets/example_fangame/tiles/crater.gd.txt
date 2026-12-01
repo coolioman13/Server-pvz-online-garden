@@ -1,0 +1,11 @@
+extends Pvz2ModTile
+## A crater: nothing can be planted in it and zombies crossing it are slowed.
+
+func _init() -> void:
+	id = "crater"
+	display_name = "Crater"
+	blocks_planting = true
+	art = {"idle": "art/crater.png"}
+
+func on_zombie_inside(api, zombie, _dt: float) -> void:
+	api.chill(zombie, 0.4)

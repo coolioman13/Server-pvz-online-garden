@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://v3isbk1wflrh"
+path="res://.godot/imported/14-08. Modern Day (The Zombies Ate Your Brains!).mp3-bc32e174a7e530f4c4281a076329a907.mp3str"
+
+[deps]
+
+source_file="res://assets/ost/14-08. Modern Day (The Zombies Ate Your Brains!).mp3"
+dest_files=["res://.godot/imported/14-08. Modern Day (The Zombies Ate Your Brains!).mp3-bc32e174a7e530f4c4281a076329a907.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

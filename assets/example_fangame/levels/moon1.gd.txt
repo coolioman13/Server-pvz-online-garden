@@ -1,0 +1,24 @@
+extends Pvz2ModLevel
+## Moon Day 1 - a scripted level: dialogue, an objective, a timed reinforcement and sun from "moonlight".
+
+func setup(L) -> void:
+	L.name("Crater Landing").world("moon").sun(200).plant_food(1)
+	L.seeds(["sunflower", "peashooter", "laser_bean", "wallnut"])
+	L.tile("moon_rock", 6, 2)
+	L.wave(["mummy", "moon_walker"])
+	L.wave(["mummy x2", "moon_walker"])
+	L.wave(["mummy_armor1", "moon_walker x2"], true)
+	L.wave(["mummy x2", "mummy_armor1", "moon_walker"])
+	L.wave(["mummy_armor1 x2", "moon_walker x3", {"type": "mummy_armor2", "row": 2, "pf": true}], true)
+
+func on_start(L) -> void:
+	L.say("Professor Pip", "They're landing! Plant Moonflowers for sun, then hold the line.", "art/guide_face.png")
+	L.say("Professor Pip", "Moon Walkers bounce over the first plant they meet - keep a second row ready.", "art/guide_face.png")
+	L.objective("lost", "Lose no more than 3 plants")
+	L.objective("kills", "Defeat 20 zombies", 20, func(): return L.board.modx.triggers.kills)
+	L.every_seconds(25.0, func(): L.add_sun(25))
+	L.on_wave_n(3, func(): L.message("A BIG GROUP IS COMING!"))
+
+func on_update(L, _dt: float) -> void:
+	if L.plants_lost() > 3:
+		L.lose("Too many plants lost!")
